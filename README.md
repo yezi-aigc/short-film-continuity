@@ -22,3 +22,8 @@
 ## 来源
 
 项目组织方式参考 [limin112/min-skill](https://github.com/limin112/min-skill)。本项目的 Skill 指令、检查方法和示例为本仓库撰写。
+
+
+## 外部资源
+
+- [Lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · AI 影视视觉风格工具箱，适合做广告、短剧的镜头画风测试。
